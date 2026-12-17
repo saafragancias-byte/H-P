@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>H&amp;P Socios | Webs, WhatsApp con IA y automatizaciones para pymes</title>
-<meta name="claude:search" content="Sitio web de una agencia que arma webs, asistentes de WhatsApp con IA y automatizaciones para pymes. Menú por secciones (inicio, quiénes somos, servicios, cómo trabajamos, preguntas frecuentes, contacto), buscador, demo de chat, precios con calculadora y una guía de tres preguntas. Blanco y negro con títulos en serif, fotos de comercios y un ampersand 3D.">
-<meta name="description" content="H&amp;P Socios arma la web, el WhatsApp con IA y las automatizaciones de tu pyme. Precios en pesos y atención en persona en zona norte, Buenos Aires.">
+<meta name="claude:search" content="Sitio web de una agencia que arma webs, asistentes de WhatsApp con IA y automatizaciones para pymes. Menú por secciones (inicio, quiénes somos, servicios, cómo trabajamos, preguntas frecuentes, contacto), buscador, demo de chat, precios con calculadora y una guía de tres preguntas. Muestra los precios en la moneda de quien la visita. Blanco y negro con títulos en serif, fotos de comercios y un ampersand 3D.">
+<meta name="description" content="H&amp;P Socios arma la web, el WhatsApp con IA y las automatizaciones de tu negocio. Trato cercano, sin tecnicismos y precios en tu moneda.">
 <meta property="og:title" content="H&amp;P Socios | Webs y WhatsApp con IA para pymes">
 <meta property="og:description" content="Tu negocio contesta, da turnos y vende aunque estés ocupado.">
 <meta property="og:image" content="img/hp-estetica.webp">
@@ -183,6 +183,9 @@ h3{font-size:19px;font-weight:650;line-height:1.25}
 .promo b{background:var(--o);color:var(--k);padding:4px 11px;border-radius:99px;font-size:13px}
 @media (max-width:900px){.pls,.calc{grid-template-columns:minmax(0,1fr)}}
 
+.curp{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;font-size:15px;font-weight:500}
+.curp select{min-height:44px;padding:0 38px 0 14px;border-radius:99px;border:0;box-shadow:inset 0 0 0 1.5px var(--l);background:var(--w) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230d0d0d' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;font:600 15px var(--f);color:var(--k);cursor:pointer}
+.cnote{font-size:13.5px;color:var(--m);margin-top:8px;max-width:60ch}
 /* guia */
 .gw{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);align-items:start}
 .track{display:flex;align-items:center;margin-top:24px;max-width:340px}
@@ -255,7 +258,7 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
 .fb2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:32px;font-size:13px;color:#8a8a86}
 @media (max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}.ct .ph{aspect-ratio:16/10}.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.fg>div:first-child{grid-column:1/-1}}
 #top{position:fixed;right:18px;bottom:20px;z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--k);color:var(--w);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 0 0 1.5px rgba(255,255,255,.25)}
-#top.on{opacity:1;pointer-events:auto}
+#top.on{opacity:1;pointer-events:auto}@media (max-width:760px){#top{display:none}}
 
 /* search */
 #srch{position:fixed;inset:0;z-index:120;display:none;background:rgba(13,13,13,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:min(12vh,90px) 14px 14px}
@@ -298,7 +301,7 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
 #req{position:fixed;inset:0;z-index:130;display:none;place-items:center;background:rgba(13,13,13,.5);padding:14px}
 #req.on{display:grid}
 .rq{background:var(--w);border-radius:20px;max-width:460px;width:100%;padding:26px}
-.rq h2{font-size:34px}.rq p{color:var(--m);margin-top:8px;font-size:15.5px}.rq .acts{margin-top:18px}
+.rq h2{font-size:34px}.rq p{color:var(--m);margin-top:8px;font-size:15.5px}.rq .acts{margin-top:18px}.ct .acts{margin-top:16px}
 </style>
 </head>
 <body>
@@ -321,8 +324,8 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
 <section id="inicio" class="hero" aria-labelledby="t1">
   <div class="wrap hg">
     <div>
-      <h1 id="t1">Webs y WhatsApp con IA para pymes de zona norte</h1>
-      <p class="sub">Tu negocio contesta, da turnos y vende aunque estés ocupado.</p>
+      <h1 id="t1">Webs y WhatsApp con IA para tu negocio</h1>
+      <p class="sub">Tu negocio contesta, da turnos y vende aunque estés ocupado. Y te atendemos como a un amigo.</p>
       <div class="acts"><a class="btn" href="#guia">Encontrá tu solución <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn gh" href="#servicios">Ver servicios</a></div>
     </div>
     <div class="vis sk" id="vis" aria-hidden="true"><div class="st">H<i>&amp;</i>P</div><canvas id="gl"></canvas></div>
@@ -347,12 +350,12 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
     <div class="ph sk"><img src="img/hp-acuerdo.webp" alt="Dos personas dándose la mano después de una reunión" width="1000" height="666" loading="lazy" decoding="async"></div>
     <div>
       <h2 id="t2">Quiénes somos</h2>
-      <p class="sub">Dos socios de Vicente López. Te atendemos en persona y te hablamos sin tecnicismos.</p>
+      <p class="sub">Dos socios que te atienden como a un amigo: te escuchamos y te explicamos todo sin tecnicismos.</p>
       <div class="people">
         <div class="pp"><span class="ini" aria-hidden="true">FH</span><div><b>Facundo Hernández</b><span>Fundador y CEO</span></div></div>
         <div class="pp"><span class="ini" aria-hidden="true">FP</span><div><b>Felipe Pegullo</b><span>Diseñador y programador</span></div></div>
       </div>
-      <ul class="facts"><li>Zona norte</li><li>Precios en pesos</li><li>Atención en persona</li></ul>
+      <ul class="facts"><li>Trato de amigos</li><li>Sin tecnicismos</li><li>Precios en tu moneda</li></ul>
     </div>
   </div>
 </section>
@@ -363,12 +366,12 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
     <div class="svg3">
       <article class="card" id="s-web">
         <div class="mock" aria-hidden="true">
-          <div class="gs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>estética en vicente lópez</div>
+          <div class="gs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>estética cerca de mí</div>
           <div class="gr"><small>esteticamalva.com.ar</small><b>Estética Malva · Faciales y depilación</b><span>Reservá tu turno online.</span></div>
         </div>
         <h3>Página web</h3>
         <p>Que te encuentren en Google y vean tus servicios.</p>
-        <p class="pr">Pago único desde <b>$90.000</b></p>
+        <p class="pr">Pago único desde <b data-ars="90000">$90.000</b></p>
       </article>
       <article class="card" id="s-ia">
         <div class="mock" aria-hidden="true">
@@ -376,7 +379,7 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
         </div>
         <h3>WhatsApp con IA</h3>
         <p>Responde las 24 horas, da turnos y recuerda.</p>
-        <p class="pr">Armado desde <b>$220.000</b></p>
+        <p class="pr">Armado desde <b data-ars="220000">$220.000</b></p>
       </article>
       <article class="card" id="s-aut">
         <div class="mock" aria-hidden="true">
@@ -385,7 +388,7 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
         </div>
         <h3>Automatizaciones</h3>
         <p>Avisos, mails y planillas que se hacen solos.</p>
-        <p class="pr">Armado desde <b>$80.000</b></p>
+        <p class="pr">Armado desde <b data-ars="80000">$80.000</b></p>
       </article>
     </div>
 
@@ -413,11 +416,13 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
 
     <div class="sb" id="precios">
       <h3>Precios</h3>
-      <p class="sub">En pesos. Hosting y dominio, a tu nombre.</p>
+      <p class="sub">En tu moneda. Hosting y dominio, a tu nombre.</p>
+      <div class="curp"><label for="cur">Ver precios en</label><select id="cur"></select></div>
+      <p class="cnote" id="curn">Precios en pesos argentinos.</p>
       <div class="pls">
-        <article class="pl" id="p-web"><h4>Página web</h4><p class="n">$90.000 <small>a $200.000</small></p><p>Pago único.</p></article>
-        <article class="pl ft" id="p-ia"><span class="tg">El más pedido</span><h4>WhatsApp con IA</h4><p class="n">$220.000 <small>a $400.000</small></p><p>Armado + $80.000 por mes.</p></article>
-        <article class="pl" id="p-aut"><h4>Automatización</h4><p class="n">$80.000</p><p>Armado + $25.000 por mes.</p></article>
+        <article class="pl" id="p-web"><h4>Página web</h4><p class="n" data-ars="90000" data-to="200000">$90.000 <small>a $200.000</small></p><p>Pago único.</p></article>
+        <article class="pl ft" id="p-ia"><span class="tg">El más pedido</span><h4>WhatsApp con IA</h4><p class="n" data-ars="220000" data-to="400000">$220.000 <small>a $400.000</small></p><p>Armado + <span data-ars="60000">$60.000</span> por mes.</p></article>
+        <article class="pl" id="p-aut"><h4>Automatización</h4><p class="n" data-ars="80000">$80.000</p><p>Armado + <span data-ars="25000">$25.000</span> por mes.</p></article>
       </div>
       <div class="calc" id="calcbox">
         <div><h4>Calculá tu combo</h4><p class="sub" style="font-size:15px;margin-top:4px">Dos o más servicios: 10% menos en el armado.</p>
@@ -466,6 +471,7 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
       <details id="f-hosting"><summary>¿El hosting y el dominio están incluidos?</summary><p>No. Los pagás directo al proveedor, así quedan a tu nombre. Te ayudamos a contratarlos.</p></details>
       <details id="f-solo"><summary>¿Puedo contratar un solo servicio?</summary><p>Sí. Si sumás dos o más, el armado tiene 10% de descuento.</p></details>
       <details id="f-tiempo"><summary>¿Cuánto tarda?</summary><p>Depende del trabajo. La fecha va en la propuesta.</p></details>
+      <details id="f-pais"><summary>¿Trabajan con negocios de todo el país?</summary><p>Sí. Trabajamos a distancia con negocios de todo el país.</p></details>
       <details id="f-baja"><summary>¿Puedo dar de baja el abono?</summary><p>Sí, cuando quieras, con el botón de baja al pie de la página o por mail.</p></details>
     </div>
   </div>
@@ -476,13 +482,15 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
     <div class="ct">
       <div>
         <h2 id="t6">Contacto</h2>
-        <p class="sub">Contanos qué necesitás. La primera charla es sin compromiso.</p>
+        <p class="sub">Escribinos como le escribirías a un amigo. La primera charla es sin compromiso.</p>
         <div class="mail"><a href="mailto:hypsocios@gmail.com?subject=Consulta%20desde%20la%20web">hypsocios@gmail.com</a><button id="cp" class="btn wt" type="button">Copiar mail</button></div>
+        <div class="acts"><a class="btn wt" href="https://wa.me/5491130199548?text=Hola%20H%26P%20Socios%2C%20les%20escribo%20desde%20la%20web." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Escribinos por WhatsApp</a></div>
         <div class="cl">
+          <a href="https://wa.me/5491130199548" target="_blank" rel="noopener"><small>WhatsApp</small><b>+54 9 11 3019-9548</b></a>
           <a href="https://www.instagram.com/hypsocios/" target="_blank" rel="noopener"><small>Instagram</small><b>@hypsocios</b></a>
           <a href="https://www.tiktok.com/@hp.socios" target="_blank" rel="noopener"><small>TikTok</small><b>@hp.socios</b></a>
           <div><small>Facebook</small><b>H&amp;P Socios</b></div>
-          <div><small>Dónde estamos</small><b>Vicente López, Buenos Aires</b></div>
+          <div><small>Dónde trabajamos</small><b>En todo el país</b></div>
         </div>
       </div>
       <div class="ph sk"><img src="img/hp-duena.webp" alt="Dueña de un negocio revisando reservas en una tablet" width="1000" height="667" loading="lazy" decoding="async"></div>
@@ -494,7 +502,7 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
         <div><h3>Servicios</h3><ul><li><a href="#s-web">Página web</a></li><li><a href="#s-ia">WhatsApp con IA</a></li><li><a href="#s-aut">Automatizaciones</a></li><li><a href="#precios">Precios</a></li></ul></div>
         <div><h3>Legal</h3><ul><li><a href="#privacidad">Política de privacidad</a></li><li><a href="#terminos">Términos y condiciones</a></li><li><button class="lnk" type="button" data-req="arrepentimiento">Botón de arrepentimiento</button></li><li><button class="lnk" type="button" data-req="baja">Botón de baja</button></li></ul></div>
       </div>
-      <div class="fb2"><span>© 2026 H&amp;P Socios. Vicente López, Buenos Aires.</span><span>Fotos: Unsplash.</span></div>
+      <div class="fb2"><span>© 2026 H&amp;P Socios. Hecho en Argentina. WhatsApp +54 9 11 3019-9548.</span><span>Fotos: Unsplash.</span></div>
     </footer>
   </div>
 </section>
@@ -520,7 +528,7 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
         <p class="up">Última actualización: 15 de diciembre de 2026</p>
         <h2 id="pv1">Quiénes somos</h2>
         <p>H&amp;P Socios es un emprendimiento de Facundo Hernández y Felipe Pegullo, con base en Vicente López, provincia de Buenos Aires. Somos responsables de los datos personales que nos compartís a través de este sitio y de nuestros canales de contacto.</p>
-        <div class="box">Razón social o titular: <span class="fill">a completar</span><br>CUIT: <span class="fill">a completar</span><br>Domicilio: <span class="fill">a completar</span>, Vicente López, Buenos Aires<br>Contacto: hypsocios@gmail.com</div>
+        <div class="box">Responsables: Facundo Hernández y Felipe Pegullo (H&amp;P Socios)<br>Domicilio: Vicente López, provincia de Buenos Aires, Argentina<br>CUIT: figura en cada propuesta y factura<br>Contacto: hypsocios@gmail.com</div>
         <h2 id="pv2">Qué datos recolectamos</h2>
         <p>Este sitio no tiene formularios que guarden información. Solo recibimos los datos que vos elegís mandarnos por mail, Instagram, TikTok, Facebook o WhatsApp: por ejemplo tu nombre, tus datos de contacto, el nombre y rubro de tu negocio y lo que nos cuentes sobre él.</p>
         <p>El chat de demostración y la guía de tres preguntas funcionan dentro de tu navegador: lo que escribas o elijas ahí no se envía ni se guarda en ningún servidor. Si usás el botón que arma un mail con tus respuestas, ese mail lo enviás vos desde tu casilla.</p>
@@ -532,7 +540,8 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
         <h2 id="pv5">Con quién los compartimos</h2>
         <p>Solo con proveedores que necesitamos para trabajar, como el correo electrónico, el hosting, la plataforma de WhatsApp y los servicios de inteligencia artificial que use el servicio contratado. Cada uno tiene sus propias políticas. También podemos compartirlos si una autoridad competente lo exige por ley.</p>
         <h2 id="pv6">Cookies y servicios externos</h2>
-        <p>Este sitio no usa cookies de seguimiento, publicidad ni analítica. Para mostrarse correctamente carga tipografías de Google Fonts y librerías desde jsDelivr; esos proveedores reciben datos técnicos de la conexión, como tu dirección IP, según sus propias políticas.</p>
+        <p>Este sitio no usa cookies de seguimiento, publicidad ni analítica. Solo guarda en tu navegador la moneda que elegiste y el tipo de cambio del día, para no volver a pedirlo. Para mostrarse correctamente carga tipografías de Google Fonts y librerías desde jsDelivr, y para convertir los precios consulta el tipo de cambio en open.er-api.com. Esos proveedores reciben datos técnicos de la conexión, como tu dirección IP, según sus propias políticas.</p>
+        <p>Para elegir en qué moneda mostrarte los precios, el sitio usa la zona horaria y el idioma de tu dispositivo. Ese dato se usa solo dentro de tu navegador y no nos llega a nosotros.</p>
         <h2 id="pv7">Cuánto tiempo los guardamos</h2>
         <p>Guardamos tus datos mientras haya una consulta abierta o un servicio contratado, y después solo el tiempo necesario para cumplir obligaciones legales, contables o impositivas.</p>
         <h2 id="pv8">Cómo los cuidamos</h2>
@@ -552,11 +561,11 @@ footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid #2c2c2c;padding:36px
         <p class="up">Última actualización: 15 de diciembre de 2026</p>
         <h2 id="tc1">Aceptación</h2>
         <p>Al usar este sitio o contratar nuestros servicios aceptás estos términos. Si no estás de acuerdo, te pedimos que no uses el sitio.</p>
-        <div class="box">Titular: <span class="fill">a completar</span><br>CUIT: <span class="fill">a completar</span><br>Domicilio: <span class="fill">a completar</span>, Vicente López, Buenos Aires<br>Contacto: hypsocios@gmail.com</div>
+        <div class="box">Titulares: Facundo Hernández y Felipe Pegullo (H&amp;P Socios)<br>Domicilio: Vicente López, provincia de Buenos Aires, Argentina<br>CUIT: figura en cada propuesta y factura<br>Contacto: hypsocios@gmail.com</div>
         <h2 id="tc2">Servicios</h2>
         <p>Ofrecemos diseño y desarrollo de páginas web, asistentes de WhatsApp con inteligencia artificial y automatizaciones para negocios. El alcance exacto de cada trabajo, sus plazos y su precio se definen en una propuesta escrita que te enviamos y que tenés que aceptar antes de empezar.</p>
         <h2 id="tc3">Precios y pagos</h2>
-        <p>Los precios del sitio están en pesos argentinos, son orientativos y pueden actualizarse. El precio que vale es el de la propuesta aceptada, durante su vigencia. El armado se paga como indique la propuesta. Los abonos mensuales se pagan por mes adelantado.</p>
+        <p>Los precios del sitio se fijan en pesos argentinos, son orientativos y pueden actualizarse. Si los ves en otra moneda, son una conversión aproximada al tipo de cambio del día y sirven solo como referencia. La moneda y el monto que valen son los de la propuesta aceptada, durante su vigencia. El armado se paga como indique la propuesta. Los abonos mensuales se pagan por mes adelantado.</p>
         <p>El descuento por combo (10% del armado al contratar dos o más servicios juntos) y la promoción de lanzamiento (primer mes de abono sin cargo para los tres primeros clientes, a cambio de una opinión sobre el servicio) se aplican solo si figuran en la propuesta.</p>
         <h2 id="tc4">Hosting, dominio y servicios de terceros</h2>
         <p>El hosting y el dominio de la web los contrata y paga el cliente, a su nombre. Los servicios pueden depender de plataformas de terceros (por ejemplo WhatsApp, Google o proveedores de inteligencia artificial) que tienen sus propios términos, precios y cambios. No somos responsables por caídas, cambios de reglas o costos de esas plataformas, pero te ayudamos a adaptarte.</p>
@@ -590,6 +599,31 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const body=document.body,SM=RM?'auto':'smooth';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+
+/* currency: show prices in the visitor's currency */
+const RATE={USD:1,ARS:1655,BRL:5.68,UYU:40,CLP:950,PYG:7300,BOB:6.96,PEN:3.6,COP:4000,MXN:18.5,GTQ:7.7,CRC:510,DOP:62,HNL:24.7,NIO:36.6,EUR:.9,GBP:.78,CAD:1.38};
+const CNAME={ARS:'Pesos argentinos',USD:'Dólares',BRL:'Reales',UYU:'Pesos uruguayos',CLP:'Pesos chilenos',PYG:'Guaraníes',BOB:'Bolivianos',PEN:'Soles',COP:'Pesos colombianos',MXN:'Pesos mexicanos',GTQ:'Quetzales',CRC:'Colones',DOP:'Pesos dominicanos',HNL:'Lempiras',NIO:'Córdobas',EUR:'Euros',GBP:'Libras',CAD:'Dólares canadienses'};
+const CC={AR:'ARS',EC:'USD',SV:'USD',PA:'USD',US:'USD',PR:'USD',VE:'USD',BR:'BRL',UY:'UYU',CL:'CLP',PY:'PYG',BO:'BOB',PE:'PEN',CO:'COP',MX:'MXN',GT:'GTQ',CR:'CRC',DO:'DOP',HN:'HNL',NI:'NIO',CU:'USD',ES:'EUR',GB:'GBP',CA:'CAD'};
+const EU='DE FR IT PT NL BE AT IE FI GR LU SK SI EE LV LT MT CY HR'.split(' ');
+const TZC={Guayaquil:'EC',Montevideo:'UY',Santiago:'CL',Punta_Arenas:'CL',Easter:'CL',Tegucigalpa:'HN',Managua:'NI',Havana:'CU',Galapagos:'EC',Asuncion:'PY',La_Paz:'BO',Lima:'PE',Bogota:'CO',Caracas:'VE',Panama:'PA',El_Salvador:'SV',Guatemala:'GT',Costa_Rica:'CR',Santo_Domingo:'DO',Puerto_Rico:'PR',
+ Sao_Paulo:'BR',Bahia:'BR',Fortaleza:'BR',Recife:'BR',Manaus:'BR',Belem:'BR',Cuiaba:'BR',Porto_Velho:'BR',Rio_Branco:'BR',Campo_Grande:'BR',Noronha:'BR',Maceio:'BR',Araguaina:'BR',Santarem:'BR',Boa_Vista:'BR',
+ Mexico_City:'MX',Cancun:'MX',Monterrey:'MX',Tijuana:'MX',Merida:'MX',Chihuahua:'MX',Hermosillo:'MX',Mazatlan:'MX',Matamoros:'MX',Bahia_Banderas:'MX',Ojinaga:'MX',
+ New_York:'US',Chicago:'US',Denver:'US',Los_Angeles:'US',Phoenix:'US',Anchorage:'US',Detroit:'US',Boise:'US',Juneau:'US',Toronto:'CA',Vancouver:'CA',Edmonton:'CA',Winnipeg:'CA',Halifax:'CA',St_Johns:'CA',Regina:'CA',
+ London:'GB',Madrid:'ES',Canary:'ES',Paris:'FR',Berlin:'DE',Rome:'IT',Lisbon:'PT',Amsterdam:'NL',Brussels:'BE',Vienna:'AT',Dublin:'IE',Helsinki:'FI',Athens:'GR',Luxembourg:'LU'};
+function tzCountry(tz){if(/^America\/(Argentina\/|Buenos_Aires|Cordoba|Mendoza|Catamarca|Jujuy|Rosario)/.test(tz))return'AR';if(/^America\/(Indiana|Kentucky|North_Dakota)\//.test(tz)||tz==='Pacific/Honolulu')return'US';return TZC[tz.split('/').pop()]||null}
+function detectCur(){try{const s=localStorage.getItem('hp-cur');if(s&&RATE[s])return s}catch(e){}
+  let cc=null;try{cc=tzCountry(Intl.DateTimeFormat().resolvedOptions().timeZone||'')}catch(e){}
+  if(!cc)for(const l of navigator.languages||[navigator.language||'']){const m=/-([a-z]{2})$/i.exec(l||'');if(m){cc=m[1].toUpperCase();break}}
+  if(!cc)return'ARS';if(EU.includes(cc))return'EUR';return CC[cc]||'USD'}
+let CUR=detectCur();
+const nice=x=>{if(x<100)return Math.round(x);const st=Math.pow(10,Math.floor(Math.log10(x))-1);return Math.round(x/st)*st};
+function fmt(ars){if(CUR==='ARS')return'$'+Math.round(ars).toLocaleString('es-AR');
+  const v=nice(ars/RATE.ARS*RATE[CUR]);return({USD:'US$',BRL:'R$',EUR:'€',GBP:'£',CLP:'$',COP:'$',MXN:'$',UYU:'$',PYG:'₲',BOB:'Bs',PEN:'S/',CRC:'₡',GTQ:'Q',HNL:'L',NIO:'C$',DOP:'RD$',CAD:'CA$'}[CUR]||CUR)+' '+v.toLocaleString('es-AR')}
+function renderCur(){
+  $$('[data-ars]').forEach(el=>{const a=+el.dataset.ars,b=el.dataset.to;el.innerHTML=b?`${esc(fmt(a))} <small>a ${esc(fmt(+b))}</small>`:esc(fmt(a))});
+  const sel=$('#cur');if(sel)sel.value=CUR;
+  $('#curn').textContent=CUR==='ARS'?'Precios en pesos argentinos.':`Valores aproximados en ${CNAME[CUR].toLowerCase()}, convertidos desde pesos argentinos al cambio del día. El precio final va en la propuesta.`;
+  calc();if(G.step===3)renderG()}
 
 /* images: skeleton until loaded */
 $$('.sk img').forEach(i=>{const k=i.closest('.sk'),d=()=>k.classList.add('ok'),f=()=>k.classList.add('ok','er');if(i.complete)(i.naturalWidth?d():f());else{i.addEventListener('load',d);i.addEventListener('error',f)}});
@@ -646,24 +680,24 @@ const IC={msj:'M4 5h16v11H8l-4 4z',tur:'M4 6h16v14H4zM4 10h16M9 3v5M15 3v5',goo:
 const svgI=k=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="${IC[k]}"/></svg>`;
 const PROB=[['msj','No llego a contestar los mensajes'],['tur','Pierdo tiempo con los turnos'],['goo','No me encuentran en Google'],['man','Hago tareas a mano todo el día']];
 const WEB=[['no','No, solo redes'],['vieja','Sí, pero vieja'],['si','Sí, y funciona bien']];
-const C={web:[90000,200000,0],tur:[220000,400000,80000],aut:[80000,80000,25000]},NAME={web:'Página web',tur:'WhatsApp con IA',aut:'Automatización'};
-const fmt=n=>'$'+Math.round(n).toLocaleString('es-AR');
+const C={web:[90000,200000,0],tur:[220000,400000,60000],aut:[80000,80000,25000]},NAME={web:'Página web',tur:'WhatsApp con IA',aut:'Automatización'};
 function quote(sel){let a=0,b=0,m=0;sel.forEach(k=>{a+=C[k][0];b+=C[k][1];m+=C[k][2]});const combo=sel.length>1;if(combo){a*=.9;b*=.9}return{a,b,m,combo,txt:!sel.length?'–':a===b?fmt(a):`${fmt(a)} a ${fmt(b)}`}}
 
 /* search */
 const IDX=[
- ['Inicio','Webs y WhatsApp con IA para pymes de zona norte.','inicio','inicio home principal'],
- ['Quiénes somos','Facundo Hernández y Felipe Pegullo, socios de Vicente López.','nosotros','nosotros quienes somos equipo socios facundo felipe empresa'],
- ['Página web','Que te encuentren en Google. Pago único desde $90.000.','s-web','web pagina sitio google instagram diseño'],
- ['WhatsApp con IA','Responde las 24 horas, da turnos y recuerda. Desde $220.000.','s-ia','whatsapp ia inteligencia artificial bot asistente turnos agenda mensajes recordatorios'],
- ['Automatizaciones','Avisos, mails y planillas que se hacen solos. Desde $80.000.','s-aut','automatizacion automatizar tareas stock planillas mails avisos ventas pedidos'],
+ ['Inicio','Webs y WhatsApp con IA para tu negocio.','inicio','inicio home principal'],
+ ['Quiénes somos','Facundo Hernández y Felipe Pegullo, dos socios que te atienden como a un amigo.','nosotros','nosotros quienes somos equipo socios facundo felipe empresa'],
+ ['Página web','Que te encuentren en Google. Pago único.','s-web','web pagina sitio google instagram diseño'],
+ ['WhatsApp con IA','Responde las 24 horas, da turnos y recuerda.','s-ia','whatsapp ia inteligencia artificial bot asistente turnos agenda mensajes recordatorios'],
+ ['Automatizaciones','Avisos, mails y planillas que se hacen solos.','s-aut','automatizacion automatizar tareas stock planillas mails avisos ventas pedidos'],
  ['Probá el asistente','Demo de chat de una estética que da turnos.','demo','demo probar prueba chat ejemplo estetica turno'],
- ['Precios','Web $90.000 a $200.000. WhatsApp con IA $220.000 a $400.000 + $80.000 por mes. Automatización $80.000 + $25.000 por mes.','precios','precio precios costo cuanto sale cuesta valor pesos abono mensual tarifa'],
+ ['Precios','Web, WhatsApp con IA y automatización, en tu moneda.','precios','precio precios costo cuanto sale cuesta valor pesos dolares reales euros moneda cambio abono mensual tarifa'],
  ['Calculá tu combo','10% menos en el armado con dos o más servicios.','calcbox','combo descuento calculadora total'],
  ['Promoción de lanzamiento','Primer mes de abono gratis para los 3 primeros clientes.','precios','promo promocion lanzamiento gratis'],
  ['¿No sabés cuál elegir?','3 preguntas y te decimos qué te conviene.','guia','guia recomendacion que necesito ayuda elegir'],
  ['Cómo trabajamos','Charla, propuesta, armado, prueba y puesta en marcha.','como-trabajamos','proceso pasos etapas como trabajan'],
- ['Contacto','hypsocios@gmail.com, Instagram @hypsocios, TikTok @hp.socios.','contacto','contacto mail email correo instagram tiktok facebook hablar escribir'],
+ ['Contacto','WhatsApp +54 9 11 3019-9548, hypsocios@gmail.com, Instagram @hypsocios.','contacto','contacto mail email correo instagram tiktok facebook hablar escribir'],
+ ['WhatsApp','+54 9 11 3019-9548','contacto','whatsapp telefono numero celular llamar wpp wsp'],
  ['Política de privacidad','Qué datos recibimos y tus derechos.','privacidad','privacidad datos personales ley 25326 cookies'],
  ['Términos y condiciones','Servicios, pagos, baja y arrepentimiento.','terminos','terminos condiciones legal contrato pagos'],
  ['Botón de arrepentimiento','Revocá una contratación a distancia dentro de los 10 días corridos.','@arrepentimiento','arrepentimiento devolucion revocar cancelar'],
@@ -722,7 +756,7 @@ function renderG(){
     h=`<div class="res gstep"><h4>Te recomendamos: ${esc(names)}</h4><ul>${benefits(sel).map(b=>`<li>${esc(b)}</li>`).join('')}</ul>
     <div class="rp"><div><small>Armado</small><b>${q.txt}</b></div><div><small>Por mes</small><b>${q.m?fmt(q.m):'Sin abono'}</b></div></div>
     <p class="rnote">${q.combo?'Incluye 10% de descuento por combo. ':''}El precio final va en la propuesta.</p>
-    <div class="racts"><a class="btn" href="${mail}">Pedir propuesta por mail</a><button type="button" class="btn gh" data-g="reset">Empezar de nuevo</button></div></div>`}
+    <div class="racts"><a class="btn" href="${'https://wa.me/5491130199548?text='+encodeURIComponent(bodyT)}" target="_blank" rel="noopener">Pedir propuesta por WhatsApp</a><a class="btn gh" href="${mail}">Por mail</a><button type="button" class="btn gh" data-g="reset">Empezar de nuevo</button></div></div>`}
   gbox.innerHTML=h}
 function focusG(){const f=gbox.querySelector('h4');if(f){f.tabIndex=-1;f.focus({preventScroll:true})}const r=gbox.getBoundingClientRect();if(r.top<100||r.top>innerHeight*.6)gbox.scrollIntoView({behavior:SM,block:'center'})}
 gbox.addEventListener('click',e=>{const o=e.target.closest('.opt'),b=e.target.closest('[data-g]');
@@ -763,7 +797,7 @@ function confirmar(n){S.step=null;inp.placeholder='Escribí un mensaje';
   ()=>{log(`Turno guardado: ${S.svc}, ${S.day}, ${S.time}, ${n}`,'ok');setTimeout(()=>log('Recordatorio programado'),700);setTimeout(()=>log('Aviso por mail a la dueña'),1400)})}
 function otra(){bot(['Decime, ¿qué necesitás?'],main())}
 function precios(){bot([SV.map(s=>`${s}: ${PRC[s]}`).join('\n')],[['Quiero un turno',turno],['Gracias',chau]])}
-function donde(){bot(['Estamos en Vicente López. Lunes a sábado, de 9 a 20.'],[['Quiero un turno',turno],['Gracias',chau]])}
+function donde(){bot(['Estamos en el centro, a media cuadra de la plaza. Lunes a sábado, de 9 a 20.'],[['Quiero un turno',turno],['Gracias',chau]])}
 function chau(){bot(['¡Gracias a vos!'],[['Empezar de nuevo',reset]])}
 function persona(){bot(['Eso te lo responde alguien del equipo. Ya le aviso.'],main(),()=>log('Consulta derivada a una persona','wn'))}
 function routeC(t){if(/turno|reserv|agend|cita/.test(t))turno();else if(/precio|cu[aá]nto|sale|cuesta|valor/.test(t))precios();else if(/d[oó]nde|direcci|horario|abren|ubic/.test(t))donde();else if(/^(hola|buen|holis|qu[eé] tal)/.test(t))bot(['¡Hola! ¿En qué te ayudo?'],main());else if(/gracias|chau|listo/.test(t))chau();else persona()}
@@ -778,6 +812,15 @@ $$('#calc input').forEach(i=>i.onchange=calc);calc();
 
 $('#cp').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('hypsocios@gmail.com');b.textContent='¡Copiado!'}catch(_){b.textContent='hypsocios@gmail.com'}setTimeout(()=>b.textContent='Copiar mail',2200)};
 
+
+const curSel=$('#cur');curSel.innerHTML=Object.keys(CNAME).map(k=>`<option value="${k}">${CNAME[k]} (${k})</option>`).join('');
+curSel.onchange=()=>{CUR=curSel.value;try{localStorage.setItem('hp-cur',CUR)}catch(e){}renderCur()};
+renderCur();
+(async()=>{if(!location.hostname||/claude|anthropic/.test(location.hostname))return;try{let c=null;try{c=JSON.parse(localStorage.getItem('hp-rates')||'null')}catch(e){}
+  if(c&&c.r&&Date.now()-c.t<432e5){Object.assign(RATE,c.r);renderCur();return}
+  const ctl=new AbortController();setTimeout(()=>ctl.abort(),4000);
+  const j=await (await fetch('https://open.er-api.com/v6/latest/USD',{signal:ctl.signal})).json();
+  if(j&&j.result==='success'&&j.rates&&j.rates.ARS){Object.keys(RATE).forEach(k=>{if(j.rates[k])RATE[k]=j.rates[k]});try{localStorage.setItem('hp-rates',JSON.stringify({t:Date.now(),r:RATE}))}catch(e){}renderCur()}}catch(e){}})();
 if(!route()&&location.hash){const t=document.getElementById(location.hash.slice(1));t&&setTimeout(()=>t.scrollIntoView(),60)}
 onScroll();
 }
